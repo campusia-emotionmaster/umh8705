@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "umh8705: interactive labs for dermatology (EMOTION Erasmus Mundus Master)"
+version: "1.0.0"
+date-released: "2026-12-23"
+doi: "10.5281/zenodo.25584068"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25584068"
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.25584069"
+    description: "Version 1.0.0"
+license: MIT
+url: "https://campusia-emotionmaster.github.io/umh8705/"
+repository-code: "https://github.com/campusia-emotionmaster/umh8705"
+authors:
+  - family-names: "Borrás Rocher"
+    given-names: "Fernando"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-5519-4573"
+  - family-names: "Zavattaro"
+    given-names: "Elisa"
+    affiliation: "Università del Piemonte Orientale"
+    orcid: "https://orcid.org/0000-0003-4537-3014"
+keywords:
+  - dermatology
+  - psoriasis
+  - PASI
+  - atopic dermatitis
+  - SCORAD
+  - UV index
+  - melanoma
+  - Breslow thickness
+  - hair cycle
+  - virtual laboratory
+  - adaptive learning
+  - AI tutor
+  - EMOTION Erasmus Mundus
